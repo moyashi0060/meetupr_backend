@@ -16,6 +16,18 @@ MeetUP+Rは、共通の趣味や言語を通じて、自然な出会いや会話
 
 ## 🛠️ 技術スタック
 
+<div align="center">
+
+![Go](https://img.shields.io/badge/Go-1.25.3-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Echo](https://img.shields.io/badge/Echo-4-00DC82?style=for-the-badge&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socket.io&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+</div>
+
 - **言語**: Go 1.25.3
 - **フレームワーク**: Echo v4
 - **データベース**: Supabase (PostgreSQL)
